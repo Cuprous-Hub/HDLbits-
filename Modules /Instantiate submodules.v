@@ -7,9 +7,9 @@ module mod_a(
   
 endmodule 
 module top_module(
-  wire input a,
-  wire input b, 
-  wire output out
+  input wire a,
+  input wire b, 
+  output wire out
 );
   mod_a inst1(
     .in1(a),
