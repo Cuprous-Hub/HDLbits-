@@ -1,7 +1,7 @@
 module mod_a(
-  wire input in1,
-  wire input in2, 
-  wire output out,
+  input wire in1,
+  input wire in2, 
+  output wire out,
 );
   assign out = in1&in2;
   
