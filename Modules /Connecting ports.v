@@ -1,8 +1,8 @@
 module top_module (
-  wire input a,
-  wire input b, 
-  wire input c, 
-  wire output y,
+  input wire a,
+  input wire b, 
+  input wire c, 
+  output wire y,
 );
   assign y = (a ^b)&c;
   /*eclaration can also be used. 
