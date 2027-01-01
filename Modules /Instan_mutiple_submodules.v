@@ -20,6 +20,7 @@ module top_module(
           .in2(b[i]),
           .out(out[i])
         );
-          end  
+        end  
+  endgenerate
           //this the use of loop instead of doing it one by one...
 endmodule 
