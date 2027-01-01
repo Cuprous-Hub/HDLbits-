@@ -1,7 +1,7 @@
 module top_module(
-  wire input a,
-  wire input b,
-  wire output y
+  input wire a,
+  input wire b,
+  output wire y
 );
   //just the regular xor...
   assign y=a^b;
