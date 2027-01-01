@@ -9,7 +9,7 @@ endmodule
 module top_module(
   wire input a,
   wire input b, 
-  wire output out, 
+  wire output out
 );
   mod_a inst1(
     .in1(a),
